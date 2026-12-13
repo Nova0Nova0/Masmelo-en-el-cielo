@@ -4,11 +4,6 @@ Aprende jugando
 Desarrollador Sergio Rafael Barón Porras
 
 
-# Masmelo-en-el-cielo
-Aprende jugando
-
-Desarrollador Sergio Rafael Barón Porras
-
 <!DOCTYPE html>
 <html lang="es">
 <head>
