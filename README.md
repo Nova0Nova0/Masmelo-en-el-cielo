@@ -12,7 +12,7 @@ Desarrollador Sergio Rafael Barón Porras
 
 
 
-<!DOCTYPE html>
+
 <html lang="es">
 <head>
   <meta charset="UTF-8" />
