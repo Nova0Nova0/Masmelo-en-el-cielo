@@ -1,10 +1,5 @@
 # Masmelo-en-el-cielo
 Aprende jugando
-
-
-
-
-
 <!DOCTYPE html>
 <html lang="es">
 <head>
