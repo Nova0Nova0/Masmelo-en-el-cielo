@@ -1,6 +1,3 @@
-# Masmelo-en-el-cielo
-Aprende jugando
-Desarrollador de software Sergio Rafael Barin Porras 
 !DOCTYPE html>
 <html lang="es">
 <head>
