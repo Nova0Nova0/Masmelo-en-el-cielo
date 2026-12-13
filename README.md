@@ -1,11 +1,7 @@
 # Masmelo-en-el-cielo
 Aprende jugando
 
-
-Desarrollador Sergio Rafael Barón Porras
-
-
-<!DOCTYPE html>
+!DOCTYPE html>
 <html lang="es">
 <head>
   <meta charset="UTF-8" />
